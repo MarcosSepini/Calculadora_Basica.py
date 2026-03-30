@@ -1,0 +1,31 @@
+while True:
+    print("Calculadora")
+    print("PARA SUBTRAÇÃO -; PARA SOMA +, PARA DIVISÃO /; PARA MULTIPLICAÇÃO *")
+
+    valor_1 = int(input("valor 1 :"))
+
+    valor_2 = int(input("valor 2 : "))
+
+    tipo_de_conta = input("tipo de conta :") 
+    
+    soma = valor_1 + valor_2
+    subtracao= valor_1 - valor_2
+    multiplicacao = valor_1 * valor_2
+    divisao = valor_1 / valor_2
+
+    if tipo_de_conta ==   "+"  :
+        soma = valor_1 + valor_2
+        print(valor_1, "+", valor_2, "=", soma)
+    elif tipo_de_conta  == "-" :
+        subtracao= valor_1 - valor_2
+        print(valor_1, "+", valor_2, "=", subtracao)
+    elif tipo_de_conta  == "*":
+        multiplicacao = valor_1 * valor_2
+        print( valor_1, "+", valor_2, "=", multiplicacao)
+    elif tipo_de_conta  == "/" :
+        divisao = valor_1 / valor_2
+        print(valor_1, "+", valor_2, "=", divisao)
+    else:
+        print("Tentativa invalida! Tente novamente.")
+
+
