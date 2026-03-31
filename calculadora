@@ -14,17 +14,13 @@ while True:
     divisao = valor_1 / valor_2
 
     if tipo_de_conta ==   "+"  :
-        soma = valor_1 + valor_2
         print(valor_1, "+", valor_2, "=", soma)
     elif tipo_de_conta  == "-" :
-        subtracao= valor_1 - valor_2
-        print(valor_1, "+", valor_2, "=", subtracao)
+        print(valor_1, "-", valor_2, "=", subtracao)
     elif tipo_de_conta  == "*":
-        multiplicacao = valor_1 * valor_2
-        print( valor_1, "+", valor_2, "=", multiplicacao)
+        print( valor_1, "*", valor_2, "=", multiplicacao)
     elif tipo_de_conta  == "/" :
-        divisao = valor_1 / valor_2
-        print(valor_1, "+", valor_2, "=", divisao)
+        print(valor_1, "/", valor_2, "=", divisao)
     else:
         print("Tentativa invalida! Tente novamente.")
 
